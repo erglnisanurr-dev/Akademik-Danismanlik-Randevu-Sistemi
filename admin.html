@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kullanıcılar</title><link rel="stylesheet" href="style.css"></head><body><header><b>Akademik Danışmanlık Randevu Sistemi</b></header><main><p class="mesaj">Statik önizleme: düğmeler işlem yapmaz. Sayfalar: <a href="giris.html">giris</a> · <a href="ogrenci.html">ogrenci</a> · <a href="hoca.html">hoca</a> · <a href="admin.html">admin</a></p><h1>Kullanıcılar</h1><form class="kart"><input type="hidden" name="id" value="0">
+  <label>Ad soyad <input name="ad" required value=""></label>
+  <label>E-posta <input type="email" name="eposta" required value=""></label>
+  <label>Şifre  <input type="password" name="sifre" required minlength="8"></label>
+  <label>Rol <select name="rol"><option>ogrenci</option><option>hoca</option><option>admin</option></select></label>  <button type="button">Ekle</button>
+</form>
+<table><tr><th>Ad</th><th>E-posta</th><th>Rol</th><th>İşlem</th></tr>
+<tr><td>Sistem Yöneticisi</td><td>admin@ornek.com</td><td>admin</td>
+<td><form><input type="hidden" name="id" value="1"><a href="#">Düzenle</a> <button type="button" name="islem" value="sil">Sil</button></form></td></tr>
+<tr><td>Dr. Ayşe Yılmaz</td><td>hoca@ornek.com</td><td>hoca</td>
+<td><form><input type="hidden" name="id" value="2"><a href="#">Düzenle</a> <button type="button" name="islem" value="sil">Sil</button></form></td></tr>
+<tr><td>Deneme Öğrenci</td><td>ogrenci@ornek.com</td><td>ogrenci</td>
+<td><form><input type="hidden" name="id" value="3"><a href="#">Düzenle</a> <button type="button" name="islem" value="sil">Sil</button></form></td></tr>
+</table>
+</main></body></html>

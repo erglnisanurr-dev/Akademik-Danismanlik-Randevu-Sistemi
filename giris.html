@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Giriş</title><link rel="stylesheet" href="style.css"></head><body><header><b>Akademik Danışmanlık Randevu Sistemi</b></header><main><p class="mesaj">Statik önizleme: düğmeler işlem yapmaz. Sayfalar: <a href="giris.html">giris</a> · <a href="ogrenci.html">ogrenci</a> · <a href="hoca.html">hoca</a> · <a href="admin.html">admin</a></p><h1>Giriş</h1><form class="kart">  <label>E-posta <input type="email" name="eposta" required></label>
+  <label>Şifre <input type="password" name="sifre" required></label>
+  <button type="button">Giriş yap</button>
+</form>
+<h2>Öğrenci kaydı</h2>
+<form class="kart"><input type="hidden" name="islem" value="kayit">
+  <label>Ad soyad <input name="ad" required minlength="3" maxlength="100"></label>
+  <label>E-posta <input type="email" name="eposta" required maxlength="150"></label>
+  <label>Şifre (en az 8) <input type="password" name="sifre" required minlength="8"></label>
+  <button type="button">Kayıt ol</button>
+</form>
+</main></body></html>

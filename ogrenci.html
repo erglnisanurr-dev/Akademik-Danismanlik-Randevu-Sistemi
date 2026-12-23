@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Randevular</title><link rel="stylesheet" href="style.css"></head><body><header><b>Akademik Danışmanlık Randevu Sistemi</b></header><main><p class="mesaj">Statik önizleme: düğmeler işlem yapmaz. Sayfalar: <a href="giris.html">giris</a> · <a href="ogrenci.html">ogrenci</a> · <a href="hoca.html">hoca</a> · <a href="admin.html">admin</a></p><h1>Randevular</h1><form class="kart"><input type="hidden" name="islem" value="kaydet"><input type="hidden" name="id" value="0">
+  <label>Hoca <select name="hoca" required>    <option value="2" >Dr. Ayşe Yılmaz</option></select></label>
+  <label>Tarih ve saat <input type="datetime-local" name="tarih" required value=""></label>
+  <label>Konu <input name="konu" required minlength="3" maxlength="200" value=""></label>
+  <button type="button">Randevu al</button>
+</form>
+<form class="filtre">
+  <input name="ara" placeholder="Konu ara" value="">
+  <select name="durum"><option value="">Tüm durumlar</option>    <option >bekliyor</option>    <option >onaylandi</option>    <option >reddedildi</option></select>
+  <button type="button">Filtrele</button>
+</form>
+<table><tr><th>Tarih</th><th>Öğrenci</th><th>Hoca</th><th>Konu</th><th>Durum</th><th>Görüşme notu</th><th>İşlem</th></tr>
+<tr><td>11.01.2027 10:00</td><td>Deneme Öğrenci</td><td>Dr. Ayşe Yılmaz</td><td>Ders seçimi</td>
+<td class="onaylandi">onaylandi</td>
+<td>Seçmeli dersler görüşüldü.</td>
+<td><form><input type="hidden" name="id" value="1">
+</form></td></tr>
+<tr><td>13.01.2027 14:30</td><td>Deneme Öğrenci</td><td>Dr. Ayşe Yılmaz</td><td>Bitirme projesi konusu</td>
+<td class="bekliyor">bekliyor</td>
+<td></td>
+<td><form><input type="hidden" name="id" value="2">
+<a href="#">Düzenle</a> <button type="button" name="islem" value="sil">Sil</button>
+</form></td></tr>
+</table>
+</main></body></html>
